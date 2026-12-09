@@ -85,5 +85,3 @@ Deployed as a Docker Space on Hugging Face: `<add Space URL here>`
 ## Future improvements
 
 Raise the tree cap (tuned models used 1,794 to 1,943 of 2,000 trees), ensemble LightGBM and XGBoost (hill climbing or stacking), pseudo-labelling, seed averaging.
-
-test
